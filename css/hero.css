@@ -1,0 +1,260 @@
+/* Split Marquee Hero Section Styles */
+#hero, .hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: calc(100vh - 88px) !important; /* Locks header + hero to exactly 100vh */
+  border-radius: 0 !important;
+  overflow: hidden;
+  background: #FAFAF8;
+  border-bottom: 1px solid #e4e2d8;
+  position: relative;
+}
+
+/* Left Panel (.hl) */
+.hl {
+  padding: 0 48px 32px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+  gap: 14px; /* Clean single source of vertical spacing */
+}
+
+.hl .badge-pill {
+  margin-bottom: 0 !important;
+}
+
+.hl h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 54px;
+  font-weight: 700;
+  color: #1E4D5C; /* --primary */
+  line-height: 1.15;
+  margin-bottom: 0 !important;
+  letter-spacing: -0.02em;
+}
+
+.hl h1 .highlight {
+  color: #F5A623; /* --secondary / amber */
+}
+
+.hl p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.02rem;
+  color: var(--text);
+  line-height: 1.6;
+  margin-bottom: 0 !important;
+  max-width: 480px;
+}
+
+/* Actions and Buttons */
+.hl .btns {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 0 !important;
+}
+
+.hl .btns .b1 {
+  background: #1E4D5C;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+
+.hl .btns .b1:hover {
+  background: #153641;
+  transform: translateY(-1px);
+}
+
+.hl .btns .b2 {
+  background: #fff;
+  color: #1E4D5C;
+  border: 1.5px solid #1E4D5C;
+  padding: 13px 26px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+
+.hl .btns .b2:hover {
+  background: rgba(30, 77, 92, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Redesigned Premium Quote Card */
+.hl .hero-quote {
+  border-left: 4px solid #F5A623;
+  padding: 16px 20px;
+  margin-bottom: 0 !important;
+  max-width: 480px;
+  background: rgba(30, 77, 92, 0.03); /* Subtle glass tint */
+  border-radius: 0 8px 8px 0;
+}
+
+.hl .quote-text {
+  font-family: 'Inter', sans-serif;
+  font-style: italic;
+  color: var(--text);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.hl .quote-author {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.8rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Trust Stats Row inside hl - Stacked Layout */
+.hl .hero-trust-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.hl .trust-item {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--primary);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+}
+
+.hl .trust-item span {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-left: 0;
+  margin-top: 4px;
+}
+
+.hl .trust-divider {
+  width: 1px;
+  height: 32px;
+  background-color: rgba(30, 77, 92, 0.15);
+}
+
+
+/* Right Panel (.hr) - Marquee Container */
+.hr {
+  background: #FAFAF8 !important;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0 !important;
+  justify-content: center;
+  padding: 0 !important;
+}
+
+/* Left/Right Edge Fade Overlays */
+.hr::before, .hr::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 70px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.hr::before {
+  left: 0;
+  background: linear-gradient(to right, #FAFAF8 20%, transparent) !important;
+}
+
+.hr::after {
+  right: 0;
+  background: linear-gradient(to left, #FAFAF8 20%, transparent) !important;
+}
+
+/* Marquee Rows */
+.row {
+  display: flex;
+  gap: 0 !important;
+  width: max-content;
+}
+
+.row.left {
+  animation: scrollLeft 22s linear infinite;
+}
+
+.row.right {
+  animation: scrollRight 26s linear infinite;
+}
+
+@keyframes scrollLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scrollRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+/* Keep marquee scrolling on hover as requested */
+
+/* Product Cards */
+.hr .card {
+  width: calc(((100vh - 88px) / 3) * 1.35) !important;
+  height: calc((100vh - 88px) / 3) !important;
+  border-radius: 0 !important;
+  flex-shrink: 0;
+  box-shadow: none !important;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  border: none !important;
+}
+
+/* Semi-transparent Tag Label */
+.hr .card .tag {
+  display: none !important; /* hidden by user request */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(30, 77, 92, 0.85); /* semi-transparent label tag */
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+  padding: 6px 4px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,221 @@
+/* Products Page Styles - Redesigned Grid */
+
+/* Products Hero Section */
+.products-hero {
+  background: linear-gradient(135deg, #1E4D5C, #14282E);
+  padding: 44px 40px;
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.products-hero .circle {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 1px solid rgba(255, 255, 255, 0.08); /* CSS border only faint circle */
+  border-radius: 50%;
+  top: -40px;
+  right: -40px;
+  pointer-events: none;
+}
+
+/* Breadcrumb Navigation */
+.breadcrumb {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 14px;
+}
+
+.breadcrumb a {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb a:hover {
+  color: #F5A623;
+}
+
+.breadcrumb span {
+  margin: 0 6px;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Hero Content */
+.products-hero .eyebrow {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #F5A623; /* eyebrow in amber */
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.products-hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--white);
+}
+
+.products-hero p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 600px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Filter Container & Tabs Row */
+.filter-container {
+  padding: 20px 40px;
+  background-color: #FAFAF8;
+  border-bottom: 1px solid #e4e2d8;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.filter-container::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: max-content;
+}
+
+.filter-tab {
+  background: transparent;
+  color: #1E4D5C;
+  border: 1px solid rgba(30, 77, 92, 0.3);
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.filter-tab:hover {
+  background-color: rgba(30, 77, 92, 0.05);
+  border-color: #1E4D5C;
+}
+
+.filter-tab.active {
+  background-color: #1E4D5C;
+  color: var(--white);
+  border-color: #1E4D5C;
+}
+
+/* Product Catalog Grid Section */
+.products-catalog {
+  padding: 32px 40px;
+  background-color: var(--white);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Product Cards */
+.pcard {
+  background-color: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1.5px solid rgba(30, 77, 92, 0.18);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.pcard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(30, 77, 92, 0.08);
+  border-color: rgba(30, 77, 92, 0.45);
+}
+
+.pcard.hidden {
+  display: none;
+}
+
+/* Image Uniform Sizing */
+.pimg-box {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  position: relative;
+  background: #eee;
+}
+
+.pimg-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* Footer Bar below Image */
+.pcard-footer {
+  background: #fff;
+  padding: 12px 14px;
+  display: block;
+}
+
+.pcard-footer h3 {
+  color: #1E4D5C;
+  font-weight: 700;
+  font-size: 14px;
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+/* Products Layout Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+  .products-catalog {
+    padding: 24px 20px !important;
+  }
+  .products-hero {
+    padding: 32px 20px !important;
+  }
+  .filter-container {
+    padding: 16px 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+}

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - FibreGlass Industries</title>
+    <!-- Link CSS variables, base styles, hero styles, products styles, and responsive styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Link Tabler Icons Webfont CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+    <!-- Sticky Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo Left -->
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Fibre Glass Industries" class="header-logo" style="height: 52px; width: auto; display: block;">
+            </a>
+
+            <!-- Center Navigation -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="products.html" class="nav-link dropdown-toggle active" id="productsDropdownBtn">
+                            Products <i class="ti ti-chevron-down dropdown-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html?category=playground" class="dropdown-item">Playground Equipment</a></li>
+                            <li><a href="products.html?category=amusement" class="dropdown-item">Amusement &amp; Water Play</a></li>
+                            <li><a href="products.html?category=furniture" class="dropdown-item">Furniture</a></li>
+                            <li><a href="products.html?category=sanitary" class="dropdown-item">Sanitary &amp; Utility</a></li>
+                            <li><a href="products.html?category=fitness" class="dropdown-item">Fitness &amp; Outdoor</a></li>
+                            <li><a href="products.html?category=industrial" class="dropdown-item">Industrial &amp; Structural</a></li>
+                            <li><a href="products.html?category=decor" class="dropdown-item">Décor &amp; Display</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="mobile-cta">
+                    <a href="contact.html" class="btn btn-quote">Get a Quote</a>
+                </div>
+            </nav>
+
+            <!-- Right CTA Button & Toggle -->
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-quote desktop-cta">Get a Quote</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                    <i class="ti ti-menu-2" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Products Page Hero -->
+    <section class="products-hero">
+        <div class="circle"></div>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a><span>›</span>Products
+        </div>
+        <span class="eyebrow">Product Catalog</span>
+        <h1>Our Complete Product Range</h1>
+        <p>24+ FRP products across 7 categories — engineered for durability, built to last decades.</p>
+    </section>
+
+    <!-- Filter Tabs Container -->
+    <div class="filter-container">
+        <ul class="filter-tabs">
+            <li><button class="filter-tab active" data-filter="all">All Products</button></li>
+            <li><button class="filter-tab" data-filter="playground">Playground Equipment</button></li>
+            <li><button class="filter-tab" data-filter="amusement">Amusement &amp; Water Play</button></li>
+            <li><button class="filter-tab" data-filter="furniture">Furniture</button></li>
+            <li><button class="filter-tab" data-filter="sanitary">Sanitary &amp; Utility</button></li>
+            <li><button class="filter-tab" data-filter="fitness">Fitness &amp; Outdoor</button></li>
+            <li><button class="filter-tab" data-filter="industrial">Industrial &amp; Structural</button></li>
+            <li><button class="filter-tab" data-filter="decor">Décor &amp; Display</button></li>
+        </ul>
+    </div>
+
+    <!-- Product Catalog Section -->
+    <section class="products-catalog">
+        <div class="products-grid">
+            <!-- Playground Equipment -->
+            <a href="product-slides.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/slides.jpg" alt="Slides" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Slides</h3>
+                </div>
+            </a>
+
+            <a href="product-multiplay.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/multiplay.jpg" alt="Multiplay Systems" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Multiplay Systems</h3>
+                </div>
+            </a>
+
+            <a href="product-animals.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/animals.jpg" alt="Animals" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Animals</h3>
+                </div>
+            </a>
+
+            <a href="product-swings.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/swings.jpg" alt="Swings" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Swings</h3>
+                </div>
+            </a>
+
+            <a href="product-seesaw.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/seesaw.jpg" alt="See-Saw" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>See-Saw</h3>
+                </div>
+            </a>
+
+            <a href="product-climber.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/climber.jpg" alt="Climber" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Climber</h3>
+                </div>
+            </a>
+
+            <a href="product-trampoline.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/trampoline.jpg" alt="Trampoline" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Trampoline</h3>
+                </div>
+            </a>
+
+            <a href="product-spring-duck.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/spring-duck.jpg" alt="Spring Duck/Horse" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Spring Duck/Horse</h3>
+                </div>
+            </a>
+
+            <a href="product-train.html" class="pcard" data-category="playground">
+                <div class="pimg-box">
+                    <img src="images/products/train.jpg" alt="Train" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Train</h3>
+                </div>
+            </a>
+
+            <!-- Amusement & Water Play -->
+            <a href="product-water-slides.html" class="pcard" data-category="amusement">
+                <div class="pimg-box">
+                    <img src="images/products/water-slides.jpg" alt="Amusement & Water Slides" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Amusement & Water Slides</h3>
+                </div>
+            </a>
+
+            <a href="product-mgr.html" class="pcard" data-category="amusement">
+                <div class="pimg-box">
+                    <img src="images/products/mgr.jpg" alt="MGR" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>MGR</h3>
+                </div>
+            </a>
+
+            <!-- Furniture -->
+            <a href="product-school-benches.html" class="pcard" data-category="furniture">
+                <div class="pimg-box">
+                    <img src="images/products/school-benches.jpg" alt="School Benches" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>School Benches</h3>
+                </div>
+            </a>
+
+            <a href="product-chairs.html" class="pcard" data-category="furniture">
+                <div class="pimg-box">
+                    <img src="images/products/chairs.jpg" alt="Chairs" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Chairs</h3>
+                </div>
+            </a>
+
+            <a href="product-tables.html" class="pcard" data-category="furniture">
+                <div class="pimg-box">
+                    <img src="images/products/tables.jpg" alt="Tables" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Tables</h3>
+                </div>
+            </a>
+
+            <a href="product-garden-benches.html" class="pcard" data-category="furniture">
+                <div class="pimg-box">
+                    <img src="images/products/garden-benches.jpg" alt="Garden Benches" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Garden Benches</h3>
+                </div>
+            </a>
+
+            <!-- Sanitary & Utility -->
+            <a href="product-toilets.html" class="pcard" data-category="sanitary">
+                <div class="pimg-box">
+                    <img src="images/products/toilets.jpg" alt="Toilets/Urinals" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Toilets/Urinals</h3>
+                </div>
+            </a>
+
+            <a href="product-dustbins.html" class="pcard" data-category="sanitary">
+                <div class="pimg-box">
+                    <img src="images/products/dustbins.jpg" alt="Dustbins" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Dustbins</h3>
+                </div>
+            </a>
+
+            <!-- Fitness & Outdoor -->
+            <a href="product-open-gym.html" class="pcard" data-category="fitness">
+                <div class="pimg-box">
+                    <img src="images/products/open-gym.jpg" alt="Open Gym Equipment" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Open Gym Equipment</h3>
+                </div>
+            </a>
+
+            <!-- Industrial & Structural -->
+            <a href="product-industrial.html" class="pcard" data-category="industrial">
+                <div class="pimg-box">
+                    <img src="images/products/industrial.jpg" alt="Industrial Products" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Industrial Products</h3>
+                </div>
+            </a>
+
+            <a href="product-domes.html" class="pcard" data-category="industrial">
+                <div class="pimg-box">
+                    <img src="images/products/domes.jpg" alt="Domes" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Domes</h3>
+                </div>
+            </a>
+
+            <a href="product-cabins.html" class="pcard" data-category="industrial">
+                <div class="pimg-box">
+                    <img src="images/products/cabins.jpg" alt="Cabins" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Cabins</h3>
+                </div>
+            </a>
+
+            <!-- Décor & Display -->
+            <a href="product-decorative.html" class="pcard" data-category="decor">
+                <div class="pimg-box">
+                    <img src="images/products/decorative.jpg" alt="Decorative Equipment" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Decorative Equipment</h3>
+                </div>
+            </a>
+
+            <a href="product-planters.html" class="pcard" data-category="decor">
+                <div class="pimg-box">
+                    <img src="images/products/planters.jpg" alt="Planters" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Planters</h3>
+                </div>
+            </a>
+
+            <a href="product-mil-exhibits.html" class="pcard" data-category="decor">
+                <div class="pimg-box">
+                    <img src="images/products/mil-exhibits.jpg" alt="MIL Exhibits" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>MIL Exhibits</h3>
+                </div>
+            </a>
+
+            <a href="product-boats.html" class="pcard" data-category="decor">
+                <div class="pimg-box">
+                    <img src="images/products/boats.jpg" alt="Boats" loading="lazy">
+                </div>
+                <div class="pcard-footer">
+                    <h3>Boats</h3>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <!-- Column 1: Brand & Address -->
+            <div class="footer-col footer-brand">
+                <div class="footer-logo-container">
+                    <img src="images/logo.png" alt="Fibre Glass Industries" class="footer-logo" style="height: 34px; width: auto; display: block;">
+                </div>
+                <p class="footer-address">
+                    Shop no 9, Vinayak Park, Opposite Rohan Honda, Near Carewell Hospital, Pune-Nashik Highway, Chakan, Tal-Khed, Dist-Pune 410501, MH
+                </p>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="ti ti-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="ti ti-chevron-right"></i> About</a></li>
+                    <li><a href="products.html"><i class="ti ti-chevron-right"></i> Products</a></li>
+                    <li><a href="gallery.html"><i class="ti ti-chevron-right"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="ti ti-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Info -->
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li>
+                        <a href="tel:+919552502791">
+                            <i class="ti ti-phone"></i> +91 9552502791
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:+919552502793">
+                            <i class="ti ti-phone"></i> +91 9552502793
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:fibreglassindustries@gmail.com">
+                            <i class="ti ti-mail"></i> fibreglassindustries@gmail.com
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Divider & Bottom Credits -->
+        <hr class="footer-divider">
+        <div class="footer-bottom">
+            <p>© 2026 Fibre Glass Industries. Established 1986. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="js/main.js"></script>
+    <!-- Products Filter Script -->
+    <script src="js/filter.js"></script>
+</body>
+</html>

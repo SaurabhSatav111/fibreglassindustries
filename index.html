@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FibreGlass Industries - Setup Ready</title>
+    <!-- Link CSS variables, base styles, and responsive styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Link Tabler Icons Webfont CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+
+<body>
+    <!-- Sticky Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo Left -->
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Fibre Glass Industries" class="header-logo"
+                    style="height: 52px; width: auto; display: block;">
+            </a>
+
+            <!-- Center Navigation -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="products.html" class="nav-link dropdown-toggle" id="productsDropdownBtn">
+                            Products <i class="ti ti-chevron-down dropdown-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="products.html?category=playground" class="dropdown-item">Playground
+                                    Equipment</a></li>
+                            <li><a href="products.html?category=amusement" class="dropdown-item">Amusement &amp; Water
+                                    Play</a></li>
+                            <li><a href="products.html?category=furniture" class="dropdown-item">Furniture</a></li>
+                            <li><a href="products.html?category=sanitary" class="dropdown-item">Sanitary &amp;
+                                    Utility</a></li>
+                            <li><a href="products.html?category=fitness" class="dropdown-item">Fitness &amp; Outdoor</a>
+                            </li>
+                            <li><a href="products.html?category=industrial" class="dropdown-item">Industrial &amp;
+                                    Structural</a></li>
+                            <li><a href="products.html?category=decor" class="dropdown-item">Décor &amp; Display</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="mobile-cta">
+                    <a href="contact.html" class="btn btn-quote">Get a Quote</a>
+                </div>
+            </nav>
+
+            <!-- Right CTA Button & Toggle -->
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-quote desktop-cta">Get a Quote</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                    <i class="ti ti-menu-2" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <!-- Left Panel -->
+        <div class="hl">
+            <!-- Badge Pill -->
+            <div class="badge-pill">
+                <i class="ti ti-award"></i>
+                <span>Established 1986 · 39+ Years of Excellence</span>
+            </div>
+
+            <!-- Title -->
+            <h1>
+                Engineering Durable<br>
+                <span class="highlight">FRP Solutions</span><br>
+                for Every Space
+            </h1>
+
+            <!-- Description -->
+            <p>
+                We manufacture and supply high-quality fiberglass reinforced plastic (FRP) products tailored for safety,
+                durability, and longevity. Our custom-engineered solutions serve play spaces, municipal infrastructure
+                projects, and commercial contractors.
+            </p>
+
+            <!-- Actions -->
+            <div class="btns">
+                <a href="contact.html" class="b1">
+                    <i class="ti ti-file-text"></i> Get a Quote
+                </a>
+                <a href="products.html" class="b2">
+                    <i class="ti ti-list"></i> View Products
+                </a>
+            </div>
+
+            <!-- Quote Block -->
+            <div class="hero-quote">
+                <p class="quote-text">
+                    "Every product we make is built to outlast the elements and the years."
+                </p>
+                <div class="quote-author">
+                    — Umesh Satav Patil, <strong>Director</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Right Panel (Marquee Rows) -->
+        <div class="hr">
+            <!-- Row 1: Water Slides, School Benches, Domes (repeated back-to-back) -->
+            <div class="row left">
+                <div class="card" style="background-image:url('images/products/water-slides/1.jpg')">
+                    <span class="tag">Water Slides</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/school-benches/1.jpg')">
+                    <span class="tag">School Benches</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/domes/1.jpg')">
+                    <span class="tag">Domes</span>
+                </div>
+                <!-- Repeat for seamless looping -->
+                <div class="card" style="background-image:url('images/products/water-slides/1.jpg')">
+                    <span class="tag">Water Slides</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/school-benches/1.jpg')">
+                    <span class="tag">School Benches</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/domes/1.jpg')">
+                    <span class="tag">Domes</span>
+                </div>
+            </div>
+
+            <!-- Row 2: Swings, Dustbins, Open Gym (repeated back-to-back) -->
+            <div class="row right">
+                <div class="card" style="background-image:url('images/products/swings/1.jpg')">
+                    <span class="tag">Swings</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/dustbins/1.jpg')">
+                    <span class="tag">Dustbins</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/open-gym/1.jpg')">
+                    <span class="tag">Open Gym</span>
+                </div>
+                <!-- Repeat for seamless looping -->
+                <div class="card" style="background-image:url('images/products/swings/1.jpg')">
+                    <span class="tag">Swings</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/dustbins/1.jpg')">
+                    <span class="tag">Dustbins</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/open-gym/1.jpg')">
+                    <span class="tag">Open Gym</span>
+                </div>
+            </div>
+
+            <!-- Row 3: Planters, Toilets/Urinals, Train (repeated back-to-back) -->
+            <div class="row left">
+                <div class="card" style="background-image:url('images/products/planters/1.jpg')">
+                    <span class="tag">Planters</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/toilets/1.jpg')">
+                    <span class="tag">Sanitary</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/train/1.jpg')">
+                    <span class="tag">Train Rides</span>
+                </div>
+                <!-- Repeat for seamless looping -->
+                <div class="card" style="background-image:url('images/products/planters/1.jpg')">
+                    <span class="tag">Planters</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/toilets/1.jpg')">
+                    <span class="tag">Sanitary</span>
+                </div>
+                <div class="card" style="background-image:url('images/products/train/1.jpg')">
+                    <span class="tag">Train Rides</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stats-grid">
+            <!-- Stat 1 -->
+            <div class="stat-cell">
+                <div class="stat-number" data-target="39">0<span class="suffix">+</span></div>
+                <div class="stat-label">Years in Business</div>
+            </div>
+            <!-- Stat 2 -->
+            <div class="stat-cell">
+                <div class="stat-number" data-target="24">0<span class="suffix">+</span></div>
+                <div class="stat-label">Product Lines</div>
+            </div>
+            <!-- Stat 3 -->
+            <div class="stat-cell">
+                <div class="stat-number" data-target="1000">0<span class="suffix">+</span></div>
+                <div class="stat-label">Installations</div>
+            </div>
+            <!-- Stat 4 -->
+            <div class="stat-cell">
+                <div class="stat-number">Pan<span class="suffix">-India</span></div>
+                <div class="stat-label">Supply Network</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="about">
+                <!-- Left Column (Content) -->
+                <div class="about-left">
+                    <span class="eyebrow">About Us</span>
+                    <h2>Built on Craftsmanship Since 1986</h2>
+                    <p class="about-para">
+                        For nearly <strong>four decades</strong>, <strong>Fibre Glass Industries</strong> has been a
+                        trusted leader in <strong>FRP manufacturing</strong>.
+                        By combining premium quality raw materials with standard, high-precision equipment, we engineer
+                        exceptionally durable fiberglass products. Our range spans custom <strong>playground
+                            equipment</strong>, <strong>premium furniture</strong>, <strong>sanitary fixtures</strong>,
+                        and <strong>rugged industrial fabrications</strong>.
+                    </p>
+                    <p class="about-para">
+                        Every product in our catalog is engineered to be <strong>lightweight</strong>,
+                        <strong>crack-resistant</strong>, and
+                        <strong>low-maintenance</strong>. Specifically designed to withstand challenging Indian
+                        climates, our FRP
+                        solutions guarantee <strong>long-lasting performance</strong> under extreme environmental
+                        stress.
+                    </p>
+                    <!-- Signature Block -->
+                    <div class="signature-block">
+                        <div class="sig-name">Umesh Satav Patil</div>
+                        <div class="sig-title">Director, Fibre Glass Industries</div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Timeline) -->
+                <div class="tl">
+                    <!-- Timeline Item 1 -->
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-year">1986</div>
+                        <div class="tl-desc">Founded in Chakan, Pune — began manufacturing FRP products</div>
+                    </div>
+                    <!-- Timeline Item 2 -->
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-year">2000s</div>
+                        <div class="tl-desc">Expanded into playground and municipal infrastructure equipment</div>
+                    </div>
+                    <!-- Timeline Item 3 -->
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-year">2010s</div>
+                        <div class="tl-desc">Grew to 24+ product lines across 7 categories</div>
+                    </div>
+                    <!-- Timeline Item 4 -->
+                    <div class="tl-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-year">Today</div>
+                        <div class="tl-desc">Pan-India supply, 1000s of successful installations</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why">
+        <div class="container">
+            <!-- Centered Header -->
+            <div class="why-header">
+                <span class="eyebrow">Why FRP</span>
+                <h2>Why Choose Our Products</h2>
+                <p class="subtext">
+                    Six qualities that make our fiberglass products stand apart
+                </p>
+            </div>
+
+            <!-- Grid of Quality Cards -->
+            <div class="why-grid">
+                <!-- Card 1 -->
+                <div class="why-card" data-step="01">
+                    <span class="why-title">Light Weight</span>
+                    <p class="why-desc">FRP is significantly lighter than concrete or steel, making transport, handling,
+                        and installation remarkably easy and cost-effective.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="why-card" data-step="02">
+                    <span class="why-title">Durable &amp; Tough</span>
+                    <p class="why-desc">Designed to endure high impact, heavy usage, and extreme environments without
+                        structural deformation or wear.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="why-card" data-step="03">
+                    <span class="why-title">Crack Proof</span>
+                    <p class="why-desc">Unlike traditional plastics or concrete, our high-grade fiberglass compounds
+                        resist fracturing, splitting, and cracking under stress.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="why-card" data-step="04">
+                    <span class="why-title">Low Maintenance</span>
+                    <p class="why-desc">Requires no painting, rust-treatment, or regular sealing. A simple wash keeps
+                        them looking brand new for decades.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="why-card" data-step="05">
+                    <span class="why-title">High Strength</span>
+                    <p class="why-desc">Boasts an exceptional strength-to-weight ratio, offering structural integrity
+                        comparable to metals but without the weight.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="why-card" data-step="06">
+                    <span class="why-title">Inherent Color</span>
+                    <p class="why-desc">Colors are pigmented directly into the gel-coat during molding, meaning they
+                        won't chip, peel, fade, or scratch off over time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Categories Section -->
+    <section id="categories">
+        <div class="container">
+            <!-- Centered Header -->
+            <div class="categories-header">
+                <span class="eyebrow">What We Manufacture</span>
+                <h2>Explore Our Product Categories</h2>
+                <p class="subtext">
+                    24+ products across 8 categories, built for every environment
+                </p>
+            </div>
+
+            <!-- Categories Grid -->
+            <div class="categories-grid">
+                <!-- Category 1 -->
+                <a href="products.html?category=playground" class="category-card cat-playground">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">Playground Equipment</span>
+                            <span class="category-count">9 Products</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 2 -->
+                <a href="products.html?category=amusement" class="category-card cat-amusement">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">Amusement &amp; Water Play</span>
+                            <span class="category-count">2 Products</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 3 -->
+                <a href="products.html?category=furniture" class="category-card cat-furniture">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">Furniture</span>
+                            <span class="category-count">4 Products</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 4 -->
+                <a href="products.html?category=industrial" class="category-card cat-industrial">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">Industrial &amp; Structural</span>
+                            <span class="category-count">3 Products</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 5 -->
+                <a href="products.html?category=sanitary" class="category-card cat-sanitary">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">Sanitary &amp; Utility</span>
+                            <span class="category-count">2 Products</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 6 -->
+                <a href="products.html?category=fitness" class="category-card cat-fitness">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">Fitness &amp; Outdoor</span>
+                            <span class="category-count">1 Product</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 7 -->
+                <a href="products.html?category=decor" class="category-card cat-decor">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">Décor &amp; Display</span>
+                            <span class="category-count">4 Products</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Category 8 -->
+                <a href="product-school-benches.html" class="category-card cat-school">
+                    <div class="category-card-overlay">
+                        <div class="category-info">
+                            <span class="category-name">School Benches &amp; Furniture</span>
+                            <span class="category-count">1 Product</span>
+                        </div>
+                        <div class="category-arrow">
+                            <i class="ti ti-chevron-right"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- View All Products CTA -->
+            <div class="categories-actions" style="margin-top: 40px; display: flex; justify-content: center;">
+                <a href="products.html" class="btn btn-primary" style="font-size: 1.05rem; padding: 12px 36px; gap: 8px;">
+                    View All Products <i class="ti ti-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process">
+        <div class="container">
+            <!-- Centered Header -->
+            <div class="process-header">
+                <span class="eyebrow">Our Process</span>
+                <h2>From Mold to Installation</h2>
+                <p class="subtext">
+                    A proven manufacturing process refined over 39 years
+                </p>
+            </div>
+
+            <!-- 4-step Grid -->
+            <div class="process-grid">
+                <!-- Step 1 -->
+                <div class="process-card">
+                    <span class="process-step-num">01</span>
+                    <h3>Design &amp; Consultation</h3>
+                    <p>We understand your space and requirements to design the right solution.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="process-card">
+                    <span class="process-step-num">02</span>
+                    <h3>Mold Preparation</h3>
+                    <p>Precision molds are prepared using proven FRP techniques.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="process-card">
+                    <span class="process-step-num">03</span>
+                    <h3>Fabrication</h3>
+                    <p>High-quality raw material is layered and cured for strength.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="process-card">
+                    <span class="process-step-num">04</span>
+                    <h3>Quality Check &amp; Delivery</h3>
+                    <p>Every product is inspected before dispatch and installation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <!-- Centered Header -->
+            <div class="section-header text-center" style="text-align: center; margin-bottom: 48px;">
+                <span class="eyebrow"
+                    style="font-size: 0.85rem; font-weight: 700; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 12px;">Reviews</span>
+                <h2
+                    style="font-size: 2.25rem; color: var(--dark); font-family: 'Space Grotesk', sans-serif; font-weight: 700; margin-bottom: 16px;">
+                    What Our Clients Say</h2>
+                <p class="subtext" style="color: var(--muted); font-size: 1rem; max-width: 600px; margin: 0 auto;">Real
+                    customer reviews from Google for our high-quality FRP products.</p>
+            </div>
+
+            <!-- Testimonials Slider -->
+            <div class="testimonials-slider-container">
+                <div class="testimonials-slider-track-wrapper">
+                    <div class="testimonials-slider-track" id="testimonialTrack">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Rahul Deshmukh</span>
+                                    <span class="review-meta-text">Society Secretary, Pune</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "We ordered outdoor playground slides and multiplay equipment for our housing society in
+                                Pune. The quality of the FRP is top-notch, robust enough for heavy kids' play, and
+                                colors have not faded even after a year of heavy sun. Highly recommended!"
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Amit Shinde</span>
+                                    <span class="review-meta-text">Procurement Lead, Chakan</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "Very professional team. We purchased custom FRP garden benches and toilets for our
+                                commercial park in Chakan. The finish is excellent, lightweight yet sturdy, and
+                                completely rust-free. The director, Umesh Patil, personally helped us select the
+                                designs."
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Sneha Kulkarni</span>
+                                    <span class="review-meta-text">Hotel Manager, Pune</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "Fibre Glass Industries manufactured custom decorative FRP structures and planters for
+                                our hotel. Excellent craftsmanship, timely delivery, and the product quality is
+                                outstanding compared to traditional plastics. Glad to work with an established 1986
+                                company."
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 4 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Vikram Salunkhe</span>
+                                    <span class="review-meta-text">Plant Manager, Chakan</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "Highly durable chemical tanks and custom industrial moldings delivered to our factory.
+                                Fibre Glass Industries holds solid standard quality checks and they never compromise on
+                                material thickness. Very satisfied with the service."
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 5 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Pranali Patil</span>
+                                    <span class="review-meta-text">School Principal, Pune</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "We bought FRP designer planters and decorative animal structures for our school play
+                                area. The kids love the animal slides and planters. The colors are very vibrant and
+                                materials are extremely safe. Excellent support from their design team."
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 6 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Suhas Joshi</span>
+                                    <span class="review-meta-text">Infrastructure Engineer, Pune</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "Best place for premium outdoor garden benches and waste bins. Their products are
+                                weather-proof, rust-proof, and can sustain heavy rain without damage. We are using their
+                                benches for over 3 years now with zero issues."
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 7 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Ganesh Patil</span>
+                                    <span class="review-meta-text">Operations Manager, Pune</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "We ordered high-quality FRP chemical storage tanks for our pharmaceutical facility in
+                                Pune. Excellent chemical resistance and structural stability. The delivery was ahead of
+                                schedule."
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 8 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Nisha Kadam</span>
+                                    <span class="review-meta-text">Pre-School Director, Chakan</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "Fibre Glass Industries provided beautiful custom FRP playground slides and swings for
+                                our pre-school in Chakan. The colors are extremely vibrant and appealing to children.
+                                Safety standards are also outstanding."
+                            </p>
+                        </div>
+
+                        <!-- Testimonial 9 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-header">
+                                <div class="reviewer-meta">
+                                    <span class="reviewer-name">Rohan Mehta</span>
+                                    <span class="review-meta-text">Architect, Pune</span>
+                                </div>
+                                <div class="review-source">
+                                    <i class="ti ti-brand-google"></i>
+                                </div>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                                <i class="ti ti-star-filled"></i>
+                            </div>
+                            <p class="testimonial-text">
+                                "Extremely happy with the custom FRP domes they manufactured for our residential
+                                project. Very lightweight yet highly durable and weather-resistant. The installation
+                                team was highly professional."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prevReviewBtn" aria-label="Previous reviews">
+                        <i class="ti ti-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots">
+                        <span class="slider-dot active" data-index="0"></span>
+                        <span class="slider-dot" data-index="1"></span>
+                    </div>
+                    <button class="slider-btn next-btn" id="nextReviewBtn" aria-label="Next reviews">
+                        <i class="ti ti-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations-section">
+        <div class="container">
+            <!-- Centered Header -->
+            <div class="section-header text-center" style="text-align: center; margin-bottom: 48px;">
+                <span class="eyebrow"
+                    style="font-size: 0.85rem; font-weight: 700; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 12px;">Contact
+                    Info</span>
+                <h2
+                    style="font-size: 2.25rem; color: var(--dark); font-family: 'Space Grotesk', sans-serif; font-weight: 700; margin-bottom: 16px;">
+                    Our Offices</h2>
+                <p class="subtext" style="color: var(--muted); font-size: 1rem; max-width: 600px; margin: 0 auto;">Visit
+                    us or get in touch through our registered or corporate offices.</p>
+            </div>
+
+            <!-- Offices Grid -->
+            <div class="offices-grid">
+                <!-- Registered Office Card -->
+                <div class="office-card">
+                    <div class="office-header registered">
+                        <h3>Registered Office</h3>
+                    </div>
+                    <div class="office-body">
+                        <div class="office-info-group">
+                            <span class="info-label">Address</span>
+                            <p class="info-value">Gat No. 718, Near Hotel Anand Cafe, NH-50 Pune-Nashik Highway, At.
+                                Post Peth, Tal-Ambegaon, Dist-Pune 410512, MH., India</p>
+                        </div>
+                        <div class="office-info-group">
+                            <span class="info-label">Contact No.</span>
+                            <p class="info-value">
+                                <a href="tel:+919822217100">+91 9822217100</a> / <a href="tel:+917066905666">+91
+                                    7066905666</a>
+                            </p>
+                        </div>
+                        <div class="office-info-group">
+                            <span class="info-label">Mail us on</span>
+                            <p class="info-value">
+                                <a href="mailto:fibreglassindustries@gmail.com">fibreglassindustries@gmail.com</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="office-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Fibre+Glass+Industries,Peth,Ambegaon,Pune&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Corporate Office Card -->
+                <div class="office-card">
+                    <div class="office-header corporate">
+                        <h3>Corporate Office</h3>
+                    </div>
+                    <div class="office-body">
+                        <div class="office-info-group">
+                            <span class="info-label">Address</span>
+                            <p class="info-value">Shop no 9, Vinayak Park, Opposite Rohan Honda, Near Carewell Hospital,
+                                Pune-Nashik Highway, Chakan, Tal-Khed, Dist-Pune 410501, MH, India.</p>
+                        </div>
+                        <div class="office-info-group">
+                            <span class="info-label">Contact No.</span>
+                            <p class="info-value">
+                                <a href="tel:+919552502791">+91 9552502791</a> / <a href="tel:+919552502793">+91
+                                    9552502793</a>
+                            </p>
+                        </div>
+                        <div class="office-info-group">
+                            <span class="info-label">Mail us on</span>
+                            <p class="info-value">
+                                <a href="mailto:fibreglassindustries@gmail.com">fibreglassindustries@gmail.com</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="office-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Fibre+Glass+Industries,Chakan,Pune&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Section -->
+    <section id="quote">
+        <div class="container">
+            <div class="quote-grid">
+                <!-- Left Column (Content & Contact Info) -->
+                <div class="quote-left">
+                    <h2>Request a Quote Today</h2>
+                    <p class="quote-para">
+                        Interested in custom playground equipment, premium furniture, utility products, or heavy-duty
+                        industrial FRP fabrications? Send us your requirements, and we will get back to you with a
+                        detailed estimate.
+                    </p>
+
+                    <!-- Contact Rows -->
+                    <div class="contact-list">
+                        <!-- Contact Row 1 -->
+                        <div class="contact-row">
+                            <div class="contact-icon-box">
+                                <i class="ti ti-phone"></i>
+                            </div>
+                            <div class="contact-info-block">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+91 9552502791 / 9552502793</span>
+                            </div>
+                        </div>
+
+                        <!-- Contact Row 2 -->
+                        <div class="contact-row">
+                            <div class="contact-icon-box">
+                                <i class="ti ti-mail"></i>
+                            </div>
+                            <div class="contact-info-block">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">fibreglassindustries@gmail.com</span>
+                            </div>
+                        </div>
+
+                        <!-- Contact Row 3 -->
+                        <div class="contact-row">
+                            <div class="contact-icon-box">
+                                <i class="ti ti-map-pin"></i>
+                            </div>
+                            <div class="contact-info-block">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Chakan, Tal-Khed, Dist-Pune 410501</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Form Card) -->
+                <div class="quote-right">
+                    <div class="form-card">
+                        <h3>Get a Quote</h3>
+                        <form id="quoteForm" novalidate>
+                            <!-- Full Name -->
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" class="form-control"
+                                    placeholder="Enter your full name">
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" class="form-control"
+                                    placeholder="Enter your 10-digit mobile number" maxlength="10">
+                            </div>
+
+                            <!-- Product Category -->
+                            <div class="form-group">
+                                <label for="category">Product Category</label>
+                                <select id="category" class="form-control">
+                                    <option value="" disabled selected>Select category</option>
+                                    <option value="playground">Playground Equipment</option>
+                                    <option value="amusement">Amusement &amp; Water Play</option>
+                                    <option value="furniture">Furniture</option>
+                                    <option value="industrial">Industrial &amp; Structural</option>
+                                    <option value="sanitary">Sanitary &amp; Utility</option>
+                                    <option value="fitness">Fitness &amp; Outdoor</option>
+                                    <option value="decor">Décor &amp; Display</option>
+                                </select>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" class="form-control"
+                                    placeholder="Describe your requirement..."></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary"
+                                style="width: 100%; justify-content: center; gap: 8px;">
+                                Send Inquiry <i class="ti ti-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <!-- Column 1: Brand & Address -->
+            <div class="footer-col footer-brand">
+                <div class="footer-logo-container">
+                    <img src="images/logo.png" alt="Fibre Glass Industries" class="footer-logo">
+                </div>
+                <p class="footer-address">
+                    Shop no 9, Vinayak Park, Opposite Rohan Honda, Near Carewell Hospital, Pune-Nashik Highway, Chakan,
+                    Tal-Khed, Dist-Pune 410501, MH
+                </p>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="ti ti-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="ti ti-chevron-right"></i> About</a></li>
+                    <li><a href="products.html"><i class="ti ti-chevron-right"></i> Products</a></li>
+                    <li><a href="gallery.html"><i class="ti ti-chevron-right"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="ti ti-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Info -->
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li>
+                        <a href="tel:+919552502791">
+                            <i class="ti ti-phone"></i> +91 9552502791
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:+919552502793">
+                            <i class="ti ti-phone"></i> +91 9552502793
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:fibreglassindustries@gmail.com">
+                            <i class="ti ti-mail"></i> fibreglassindustries@gmail.com
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Divider & Bottom Credits -->
+        <hr class="footer-divider">
+        <div class="footer-bottom">
+            <p>© 2026 Fibre Glass Industries. Established 1986. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="js/main.js"></script>
+    <!-- Form Validation Script -->
+    <script src="js/form.js"></script>
+</body>
+
+</html>
